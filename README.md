@@ -6,3 +6,4 @@ Use this package when a fixed-dimension tuple of scalars means a position read r
 
 - A one-dimensional `Coordinate<1, Scalar>` orders by its single component.
 - `Coordinate<N, Scalar>.System<Point, Failure>` caches nothing: every `coordinates(of:)` and `point(at:)` calls the closure the system was built with, and that closure's error reaches the caller unchanged. The system does not check that the two closures are inverses; that is the builder's responsibility.
+- With the trait `Tagged`, `import Coordinate` also re-exports `Tagged`. coordinate adds no initializer to `Tagged`: a tagged coordinate is `Tagged(Coordinate(x: 1, y: 2))`, through the initializer that `Tagged` itself declares.

@@ -20,7 +20,9 @@ extension Coordinate: Comparable where N == 1, Scalar: Comparable {
 }
 
 extension Coordinate {
-    public subscript(index: Int) -> Scalar { components[index] }
+    public subscript<Position: BinaryInteger>(index: Position) -> Scalar {
+        components[Int(index)]
+    }
 }
 
 extension Coordinate {
