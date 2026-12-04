@@ -11,11 +11,13 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/rule-codes/vector", branch: "main"),
         .package(url: "https://github.com/rule-codes/tagged", branch: "main"),
+        .package(url: "https://github.com/rule-codes/ordinal", branch: "main"),
     ],
     targets: [
         .target(
             name: "Coordinate",
             dependencies: [
+                .product(name: "Ordinal", package: "ordinal"),
                 .product(name: "Tagged", package: "tagged"),
                 .product(name: "Vector", package: "vector"),
             ]

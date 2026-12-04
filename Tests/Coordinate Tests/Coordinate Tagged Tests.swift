@@ -15,9 +15,9 @@
                 #expect(value.underlying.y == 2)
             }
 
-            @Test func `A generic position reads a component of a tagged coordinate`() {
+            @Test func `An ordinal position reads a component of a tagged coordinate`() {
                 let value: Tagged<Screen, Coordinate<3, Int>> = Tagged(Coordinate(x: 1, y: 2, z: 3))
-                let position: UInt8 = 2
+                let position: Ordinal = 2
 
                 #expect(value.underlying[position] == 3)
             }

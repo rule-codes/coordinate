@@ -1,3 +1,4 @@
+public import Ordinal
 public import Vector
 
 public struct Coordinate<let N: Int, Scalar> {
@@ -20,9 +21,7 @@ extension Coordinate: Comparable where N == 1, Scalar: Comparable {
 }
 
 extension Coordinate {
-    public subscript<Position: BinaryInteger>(index: Position) -> Scalar {
-        components[Int(index)]
-    }
+    public subscript(index: Ordinal) -> Scalar { components.components[index] }
 }
 
 extension Coordinate {
