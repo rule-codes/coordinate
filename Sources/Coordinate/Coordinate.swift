@@ -21,7 +21,7 @@ extension Coordinate: Comparable where N == 1, Scalar: Comparable {
 }
 
 extension Coordinate {
-    public subscript(index: Ordinal) -> Scalar { components.components[index] }
+    public subscript(position: Ordinal) -> Scalar { components.components[position] }
 }
 
 extension Coordinate {
