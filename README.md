@@ -1,6 +1,6 @@
 # coordinate
 
-Use this package when a fixed-dimension tuple of scalars means a position read relative to some origin and axes, and you need to convert between such readings and the points they name. Start from `Coordinate<N, Scalar>` for the reading itself and `Coordinate<N, Scalar>.System<Point, Failure>` for the conversion. Use swift-vector for a tuple with componentwise arithmetic and no positional meaning, swift-point for the position itself independent of any origin, and swift-displacement for the difference between two positions.
+Use this package when a fixed-dimension tuple of scalars means a position read relative to some origin and axes, and you need to convert between such readings and the points they name. Start from `Coordinate<N, Scalar>` for the reading itself and `Coordinate<N, Scalar>.System<Point, Failure>` for the conversion. Use vector for a tuple with componentwise arithmetic and no positional meaning, point for the position itself independent of any origin, and displacement for the difference between two positions.
 
 ## Laws
 
