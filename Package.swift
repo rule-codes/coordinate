@@ -25,8 +25,7 @@ let package = Package(
         .testTarget(
             name: "Coordinate Tests",
             dependencies: [
-                .target(name: "Coordinate"),
-                .product(name: "Tagged", package: "tagged"),
+                .target(name: "Coordinate")
             ]
         ),
     ],
