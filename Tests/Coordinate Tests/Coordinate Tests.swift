@@ -18,3 +18,23 @@ extension `Coordinate Tests` {
         }
     }
 }
+
+@Test
+func `a system converts between points and coordinates`() {
+    let origin = 10
+    let system = Coordinate<1, Int>.System<Int, Never>(
+        coordinates: { Coordinate(x: $0 - origin) },
+        point: { $0.x + origin }
+    )
+    #expect(system.coordinates(of: 13) == Coordinate(x: 3))
+    #expect(system.point(at: Coordinate(x: -4)) == 6)
+}
+
+@Test
+func `a one dimensional coordinate orders and reads as its raw value`() {
+    let low = Coordinate<1, Int>(rawValue: 2)
+    let high = Coordinate<1, Int>(rawValue: 5)
+    #expect(low.rawValue == 2)
+    #expect(low < high)
+    #expect(!(high < low))
+}
