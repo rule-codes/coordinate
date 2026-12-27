@@ -1,4 +1,4 @@
-public import Ordinal
+public import Finite
 public import Vector
 
 public struct Coordinate<let N: Int, Scalar> {
@@ -21,7 +21,8 @@ extension Coordinate: Comparable where N == 1, Scalar: Comparable {
 }
 
 extension Coordinate {
-    public subscript(position: Ordinal) -> Scalar { components.components[position] }
+    @inlinable
+    public subscript(position: Finite.Ordinal<N>) -> Scalar { components[position] }
 }
 
 extension Coordinate {
