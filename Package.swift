@@ -18,7 +18,7 @@ let package = Package(
             name: "Coordinate",
             dependencies: [
                 .product(name: "Ordinal", package: "ordinal"),
-                .product(name: "Tagged", package: "tagged"),
+                .product(name: "Tagged", package: "tagged", condition: .when(traits: ["Tagged"])),
                 .product(name: "Vector", package: "vector"),
             ]
         ),
